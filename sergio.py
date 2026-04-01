@@ -1,2 +1,3 @@
 nombre = 'sergio';
-print(nombre);
+apellidos = "Gutierrez Ramos "
+print(nombre, apellidos);
