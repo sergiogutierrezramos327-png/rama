@@ -1,0 +1,2 @@
+nombre = 'sergio';
+print(nombre);
